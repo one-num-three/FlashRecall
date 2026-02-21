@@ -1,0 +1,39 @@
+# Android Studio / IntelliJ
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/modules/
+/.idea/runConfigurations/
+/.idea/shelf/
+/.idea/vcs.xml
+/.idea/kotlin_compiler.xml
+/.idea/jsLibraryMappings.xml
+
+# Built variants
+/build
+/*/build
+
+# Log files
+*.log
+build_log.txt
+compile_log.txt
+build_verify.txt
+build_err.log
+crash_logs_local.txt
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Private files (backups, etc.)
+*.zip
+.venv/
+.kotlin/
+exmaple_ui/
+
